@@ -28,6 +28,13 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+# Installation
+yt-dlp installed with python should allow the plugin to appear. It is a lot smaller
+than deno making cyjs a great choice for diskspace needs.
+```
+pip install yt-dlp-cyjs
+```
+
 # Alternatives
 There are 2 different solvers that I have made this is one of them.
 - [yt-dlp-pyquickjs-ng](https://github.com/Vizonex/yt-dlp-pyquickjs-ng)
