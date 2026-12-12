@@ -1,18 +1,22 @@
 [project]
 name = "yt-dlp-cyjs"
 version = "0.1.0"
-description = "CyJS Plugin for solving google's god forsaken scripts."
+description = "CyJS Plugin for solving google's god forsaken youtube js challenges."
 readme = "README.md"
 authors = [
     { name = "Vizonex", email = "VizonexBusiness@gmail.com" }
 ]
 requires-python = ">=3.11"
 dependencies = [
-    "cyjs>=0.4.0",
+    "cyjs>=0.4.1",
+    "yt-dlp>=2026.12.6",
     "yt-dlp-ejs>=0.8.0",
 ]
 
 [build-system]
-requires = ["uv_build>=0.11.15,<0.12.0"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
+[tool.hatch.build.targets.wheel]
+# Point hatchling to find yt_dlp_plugins inside src/
+packages = ["src/yt_dlp_plugins", "src/yt_dlp_cyjs"]
