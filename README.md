@@ -28,3 +28,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+# Alternatives
+There are 2 different solvers that I have made this is one of them.
+- [yt-dlp-pyquickjs-ng](https://github.com/Vizonex/yt-dlp-pyquickjs-ng)
+
